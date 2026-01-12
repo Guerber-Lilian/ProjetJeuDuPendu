@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:id="introVbox" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Button alignment="BASELINE_LEFT" mnemonicParsing="false" onAction="#boutonJouer" prefHeight="50.0" prefWidth="230.0" text="        JOUER">
+         <font>
+            <Font name="Comic Sans MS" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="51.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/images-removebg-preview.png" />
+               </image>
+            </ImageView>
+         </graphic>
+         <VBox.margin>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </VBox.margin>
+      </Button>
+      <Button alignment="BASELINE_LEFT" mnemonicParsing="false" onAction="#boutonOptions" prefHeight="50.0" prefWidth="230.0" text="        OPTIONS">
+         <font>
+            <Font name="Comic Sans MS" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="51.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/WhatsApp_Image_2025-03-17_a_21.44.09_809f979d-removebg-preview.png" />
+               </image>
+            </ImageView>
+         </graphic>
+         <VBox.margin>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </VBox.margin>
+      </Button>
+      <Button alignment="BASELINE_LEFT" mnemonicParsing="false" onAction="#boutonAide" prefHeight="50.0" prefWidth="230.0" text="        AIDE">
+         <font>
+            <Font name="Comic Sans MS" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="51.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/WhatsApp_Image_2025-03-18_a_13.10.37_f803b4a9-removebg-preview.png" />
+               </image>
+            </ImageView>
+         </graphic>
+         <VBox.margin>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </VBox.margin>
+      </Button>
+      <Button alignment="BASELINE_LEFT" mnemonicParsing="false" onAction="#boutonQuitter" prefHeight="50.0" prefWidth="230.0" text="        QUITTER">
+         <font>
+            <Font name="Comic Sans MS" size="18.0" />
+         </font>
+         <graphic>
+            <ImageView fitHeight="51.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/images-removebg-preview(1)(1).png" />
+               </image>
+            </ImageView>
+         </graphic>
+         <VBox.margin>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </VBox.margin>
+      </Button>
+   </children>
+</VBox>

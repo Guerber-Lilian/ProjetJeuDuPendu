@@ -1,0 +1,16 @@
+
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+.root {
+  -fx-background-image: url("/images/backgroundLight.jpg");
+  -fx-background-repeat: no-repeat;
+  -fx-background-size: 99.8% 99%;     
+}
+
+#backgroundIntro {
+  -fx-background-image: url("/images/intro.png");
+  -fx-background-repeat: no-repeat;
+  -fx-background-size: 99.8% 99%;    
+}
+
+
+

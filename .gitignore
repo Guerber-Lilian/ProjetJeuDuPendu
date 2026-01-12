@@ -1,0 +1,23 @@
+### IntelliJ IDEA ###
+.idea/
+**/.idea/
+*.iml
+
+### Build ###
+out/
+**/out/
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# Generated files
+bin/
+
+# Ignorer les fichiers spécifiques aux logs ou autres fichiers de configuration
+*.log
+*.tmp
+
+# Ignorer les fichiers de sauvegarde
+*~
